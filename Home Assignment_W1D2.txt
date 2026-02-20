@@ -1,0 +1,58 @@
+*Home Assignments-Week1*
+
+1) From open router ai -(https://openrouter.ai/models)
+Context window ,input token and output token
+Open ai -3 models
+ i.  openai/gpt-5-nano
+
+Context window-400k
+input token -$0.05/M
+output token -$0.40/M
+
+ ii. openai/gpt-oss-120b
+
+Context window-131k
+input token -$0.039/m
+output token -$0.19/M
+
+ iii.openai/gpt-5.2
+
+Context window-400k
+input token -$1.75/M
+output token-$14/M
+
+
+
+Claude 3 models
+
+anthropic/claude-haiku-4.5
+200k Context
+$1/M IP token
+$5/M OP token
+anthropic/claude-3.5-haiku
+200k Context
+$0.80/M IP token
+$4/M OP token
+anthropic/claude-3-haiku
+   200k context
+   $0.25?M IP token
+   $1.25/M OP token
+
+Qwen 3 models
+
+qwen/qwen3-235b-a22b-2507
+262k Context
+   $0.071/M IP token
+   $0.10/M token
+2. qwen/qwen3-coder-next
+   262k Cpntext
+   $0.12/M IP token
+   $0.75?M OP token
+
+3. qwen/qwen3-embedding-8b
+   32K context
+   $0.01/M IP Token
+    $0/m OP Token
+
+2) Check for the Moderation models in groq (https://console.groq.com/)
+openai/gpt-oss-safeguard-20b
