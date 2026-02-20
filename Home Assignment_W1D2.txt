@@ -55,4 +55,12 @@ qwen/qwen3-235b-a22b-2507
     $0/m OP Token
 
 2) Check for the Moderation models in groq (https://console.groq.com/)
+
 openai/gpt-oss-safeguard-20b
+
+
+3)Qwen using transformer or Moe:
+Some of Models
+Qwen2 / Qwen2.5 -> Dense Transformers
+Qwen->MoE
+Qwen1.5->MoE
